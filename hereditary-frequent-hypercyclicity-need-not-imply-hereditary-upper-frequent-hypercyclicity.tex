@@ -1,0 +1,646 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\N}{\mathbb N}
+\newcommand{\lo}{\underline d}
+\newcommand{\hi}{\overline d}
+\newcommand{\NT}{\mathcal N_T}
+\title{Hereditary frequent hypercyclicity need not imply hereditary upper frequent hypercyclicity}
+\author{Yitzchak Shmalo\thanks{Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer
+Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel. Research done in partnership with Axia
+(BRAG Research Partnership).}}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A unilateral weighted backward shift on the complex space $c_0$ is
+constructed which is hereditarily frequently hypercyclic and fails
+hereditary upper frequent hypercyclicity. This answers Question~9.17
+of Bayart, Grivaux, Matheron and Menet. We also show that an upper
+frequently hypercyclic weighted backward shift on $c_0$ is hereditarily
+upper frequently hypercyclic exactly when, for every bound, the set of
+integers $n$ for which the product of the first $n$ weights has modulus
+at most that bound has upper density zero.
+\end{abstract}
+
+\section{Introduction}
+The hereditary forms of frequent hypercyclicity were introduced by
+Bayart, Grivaux, Matheron and Menet \cite{bgmm}.
+An operator is hereditarily frequently hypercyclic when every
+countable list of open targets, each paired with a set of times of
+positive lower density, is met by one vector along a positive lower
+density of each set; the upper form uses upper density throughout.
+Bayart, Grivaux, Matheron and Menet show that operators with a
+perfectly spanning set of unimodular eigenvectors are hereditarily
+upper frequently hypercyclic \cite[Theorem~3.20]{bgmm}, and they end
+their paper with a list of questions. Several have since been
+answered: He gave a chaotic hereditarily frequently hypercyclic
+operator that is not mixing \cite{he-rigid} and one whose only
+periodic point is zero \cite{he}, and Zhao gave further examples
+\cite{zhao}. It is shown in \cite{shmalo-upper}, in answer to
+Questions~9.3, 9.7 and~9.23, that hereditary upper frequent
+hypercyclicity coincides with its weak form and that an ergodic
+invariant measure of full support forces it. The weighted shift on
+\(c_0\) constructed in \cite{shmalo-q98} for Question~9.8 is
+hereditarily transitive along sets of positive lower density and not
+hereditarily frequently hypercyclic. These results do not cover
+Question~9.17: the mixing operator of \cite{shmalo-upper} is not
+hereditarily frequently hypercyclic, the operators with an ergodic
+measure of full support there are hereditarily upper frequently
+hypercyclic, and the shift of \cite{shmalo-q98} is not hereditarily
+frequently hypercyclic.
+
+Question~9.17 of \cite{bgmm} asks whether hereditary frequent
+hypercyclicity implies hereditary upper frequent hypercyclicity. We
+show that it does not: Theorem~\ref{t:counterexample} gives a weighted
+backward shift \(T\) on \(c_0\) with the lower property and without the
+upper one. The weight products equal one on a set \(B\) of positive
+upper density that lies in a sparse sequence of blocks
+\((N_k,2N_k]\). The zeroth coordinate of \(T^nx\) is then \(x_n\) for
+\(n\in B\), which rules out the upper property. A set of positive
+lower density meets a syndetic set of the dyadic intervals away from
+these blocks in a positive proportion, and the lower-density
+prescriptions are served there, where the weight products are large. Section~\ref{s:shift} shows that
+this is the only obstruction for shifts on \(c_0\): an upper frequently
+hypercyclic shift is hereditarily upper frequently hypercyclic exactly
+when the sets where the weight products stay bounded have upper
+density zero.
+
+\section{A counterexample to the hereditary implication}\label{s:counter}
+
+Let \(\N=\{1,2,\ldots\}\), \(\N_0=\N\cup\{0\}\), and write
+\[
+\lo(A)=\liminf_{N\to\infty}\frac{|A\cap[1,N]|}{N},
+\qquad
+\hi(A)=\limsup_{N\to\infty}\frac{|A\cap[1,N]|}{N}
+\]
+for \(A\subset\N\). A bounded operator \(T\) is hereditarily frequently
+hypercyclic if, for every sequence \((A_j,U_j)_{j\ge1}\) with
+\(\lo(A_j)>0\) and \(U_j\) nonempty open, some \(x\) satisfies
+\(\lo(\{n\in A_j:T^nx\in U_j\})>0\) for every \(j\).
+The hereditary upper property uses \(\hi\) in both places.
+
+\begin{theorem}\label{t:counterexample}
+There is a hereditarily frequently hypercyclic unilateral weighted
+backward shift on the complex space \(c_0(\N_0)\) that is not
+hereditarily upper frequently hypercyclic.
+\end{theorem}
+
+Bayart, Grivaux, Matheron and Menet ask whether the hereditary lower
+property implies the hereditary upper property
+\cite[Question~9.17]{bgmm}. Theorem~\ref{t:counterexample} gives a
+negative answer. The shift also fails topological mixing.
+He \cite{he-rigid} answered \cite[Question~9.16]{bgmm} with a
+chaotic hereditarily frequently hypercyclic operator on Hilbert space
+that is uniformly rigid, hence not topologically mixing, and Zhao
+\cite{zhao} gave another chaotic hereditarily frequently hypercyclic
+operator that is not topologically mixing; Theorem~\ref{t:counterexample}
+gives a weighted shift on \(c_0\) that is hereditarily frequently
+hypercyclic and not topologically mixing. The shift has no unimodular
+eigenvectors in \(c_0\), since \(P_n=1\) on an infinite set, so it is
+not chaotic; He \cite{he} answered \cite[Question~9.18]{bgmm} with a
+hereditarily frequently hypercyclic operator on Hilbert space whose
+only periodic point is zero.
+
+\subsection{Assigning dyadic intervals}
+
+Call a set of nonnegative integers eventually syndetic if every interval
+of some fixed finite length sufficiently far out meets the set.
+
+\begin{lemma}\label{l:assign}
+For every sequence \((J_j)_{j\ge1}\) of eventually syndetic sets
+of nonnegative integers, there are eventually syndetic
+\(S_j\subset J_j\) that are pairwise disjoint and whose union contains
+no consecutive integers.
+\end{lemma}
+
+\begin{proof}
+For each \(j\), partition a tail of \(\N_0\) into consecutive
+intervals \(H_{j,k}\) of one fixed length \(R_j\), indexed by \(k\ge0\).
+Choose the length and tail so that
+\(C_{j,k}=J_j\cap H_{j,k}\) has at least \(4\cdot 2^j\) elements.
+For any finite collection \(\mathcal F\) of pairs \((j,k)\), assign
+mass \(4/|C_{j,k}|\) to each element of \(C_{j,k}\) for each
+\((j,k)\in\mathcal F\). An integer belongs to at most one \(C_{j,k}\)
+for each \(j\), so its total mass is at most
+\(\sum_{j\ge1}2^{-j}=1\). Thus the union of the candidate sets
+has at least \(4|\mathcal F|\) elements. Hall's marriage theorem
+on four copies of each pair gives mutually disjoint sets
+\(D_{j,k}\subset C_{j,k}\) of size four. In the countable case,
+apply the finite theorem to initial segments and take a diagonal
+subsequence, using the finiteness of each \(C_{j,k}\).
+
+On the union of any finitely many \(D_{j,k}\), join consecutive
+integers by an edge. The graph has maximum degree two. Haxell's
+independent transversal theorem \cite{haxell} (classes of size at
+least twice the maximum degree; see also \cite{szabo-tardos}) gives a
+selection of one integer
+per class \(D_{j,k}\) with no consecutive integers. A second
+diagonal subsequence gives such a selection for all pairs.
+For each \(j\), the integers selected from its classes form \(S_j\).
+There is one in each \(H_{j,k}\), so \(S_j\) is eventually syndetic.
+\end{proof}
+
+For \(t\in\N_0\) let \(I_t=(2^t,2^{t+1}]\cap\N\).
+If \(\lo(A)>0\), there is \(a>0\) such that
+\[
+J(A,a)=\{t\in\N_0: |A\cap I_t|\ge a 2^t\}
+\]
+is eventually syndetic. Indeed, choose \(\lo(A)>2a>0\) and an integer
+\(g\ge1\) with \(2^{-g}<a\). If \(t-g+1,\ldots,t\) all lie outside
+\(J(A,a)\), then
+\[
+ |A\cap[1,2^{t+1}]|
+ \le 2^{t-g+1}+a\sum_{s=t-g+1}^{t}2^s
+ <(2^{-g}+a)2^{t+1}<2a\,2^{t+1}.
+\]
+This is impossible for large \(t\). An eventually syndetic set
+remains eventually syndetic after deleting intervals of uniformly
+bounded length whose successive gaps tend to infinity. In fact,
+if the original gap bound is \(g\) and the deletion lengths are
+at most \(b\), any sufficiently late interval of \(2g+b\) consecutive
+integers meets at most one deletion interval. Its undeleted
+portion contains \(g\) consecutive integers.
+
+\subsection{The weights}
+
+Let \(\mathbb T=\mathbb R/\mathbb Z\) with its usual circular metric
+and normalized Lebesgue measure \(\lambda\), and fix an irrational
+real number \(\alpha\). Take a closed \(K\subset\mathbb T\) of positive
+measure disjoint from \(\{u\alpha\bmod 1:u\in\mathbb Z\}\).
+For example, remove the open arcs about \(u\alpha\bmod1\) of radii
+\(2^{-|u|-5}\). Their lengths sum to \(3/16\). Write
+\(K_\eta=\{z\in\mathbb T:\operatorname{dist}_{\mathbb T}(z,K)<\eta\}\).
+
+Set \(\eta_k=2^{-k}\) for \(k\ge1\). Choose integers \(m_k\ge3\) with
+\(m_{k+1}-m_k\ge10\) and \(m_{k+1}-m_k\to\infty\). Take them
+large enough that, with \(N_k=2^{m_k}\),
+\[
+ B_k=\{n\in(N_k,2N_k]\cap\N:n\alpha\bmod1\in K_{\eta_k}\}
+ \quad\text{satisfies}\quad |B_k|\ge \lambda(K)N_k/2. \tag{1}
+\]
+Here is a direct counting justification. For any \(\eta>0\), choose
+a reduced rational \(p/q\) with \(|\alpha-p/q|<q^{-2}\) and
+\(3/(2q)<\eta\). Such \(q\) are unbounded by the pigeonhole
+approximation of an irrational: for each integer \(Q\ge2\) the
+\(Q+1\) fractional parts of \(i\alpha\) for \(0\le i\le Q\) yield
+\(1\le q\le Q\) and \(p\in\mathbb Z\) with
+\(|q\alpha-p|<1/Q\). Reducing the fraction preserves the
+\(q^{-2}\) bound and the denominators are unbounded since the
+errors tend to zero. In a run \(a+1,\ldots,a+q\) the corresponding
+rotation points are within \(1/q\) of the equally spaced grid
+\(a\alpha+ip/q\), \(1\le i\le q\), modulo one. At least
+\(\lambda(K)q\) grid cells of length \(1/q\) centered at these grid
+points meet \(K\). Each of their centers is within \(1/(2q)\)
+of \(K\), so the corresponding rotation points are in \(K_\eta\).
+For \(\eta=\eta_k\) choose \(N_k\ge 2q\). Full blocks of length \(q\)
+in \((N_k,2N_k]\) give (1).
+
+Let \(B=\{0\}\cup\bigcup_{k\ge1}B_k\) and for \(n\in\N_0\) put
+\[
+ P_n=2^{\operatorname{dist}(n,B)},\qquad
+ w_n=P_n/P_{n-1}\quad(n\ge1),
+\]
+where \(\operatorname{dist}(n,B)\) is integer distance. Then \(P_0=1\),
+and \(1/2\le w_n\le2\) by the Lipschitz inequality for distance.
+The bounded shift \(T\) on \(c_0(\N_0)\) with these weights has
+\[
+ (T^nx)_\ell=\frac{P_{n+\ell}}{P_\ell}x_{n+\ell}
+ \qquad(n,\ell\in\N_0).
+\]
+At \(2N_k\), (1) gives \(\hi(B\cap\N)\ge\lambda(K)/4>0\).
+For every \(n\in B\cap\N\), \(P_n=1\) and hence
+\((T^nx)_0=x_n\) for all \(x\in c_0\). The return set to
+the open ball of radius \(1/2\) about \(e_0=(1,0,\ldots)\), restricted
+to \(B\cap\N\), is finite for every \(x\).
+The same ball cannot be reached at arbitrarily late times in
+\(B\cap\N\) from the ball of radius \(1/2\) about zero, so the shift
+fails topological mixing as well.
+
+\subsection{The hereditary lower property}
+
+A dyadic interval \(I_t\) is eligible if
+\(t\notin[m_k-2,m_k+3]\) for every \(k\ge1\). For any \(m\in I_t\)
+in an eligible interval and each \(k\), either \(m\le N_k/4\)
+or \(m>16N_k\). Consequently
+\[
+ B\ \subset\ [0,m/8]\cup[4m,\infty),
+ \qquad
+ P_u\ge 2^{m/4}\quad
+   \text{for every integer }u\in[m/2,9m/8]. \tag{2}
+\]
+Indeed, \(B_k\subset(N_k,2N_k]\) is above \(4m\) in the first case
+and below \(m/8\) in the second, and \(0\le m/8\).
+
+Fix any sequence \((A_j,U_j)_{j\ge1}\) with \(\lo(A_j)>0\) and
+\(U_j\) nonempty open in \(c_0\). Choose a finitely supported
+\(v_j\) with support in \([0,r_j]\), \(r_j\in\N_0\), and
+\(\varepsilon_j>0\) such that the open ball about \(v_j\) of
+radius \(\varepsilon_j\) lies in \(U_j\). Put
+\[
+ C_j=\max_{0\le\ell\le r_j}|P_\ell(v_j)_\ell|.
+\]
+Choose \(M_j\ge1\) so large that, for each \(m\ge M_j\),
+\[
+ r_j\le m/8,\qquad C_j\le 2^{m/16},\qquad
+ 2^{-m/16}<\varepsilon_j/2. \tag{3}
+\]
+Choose an integer \(L_j\ge1\) with \(C_j2^{-L_j}<\varepsilon_j/2\).
+Since \(K\) is closed and avoids every integer multiple of \(\alpha\),
+choose \(\theta_j>0\) with
+\[
+ \operatorname{dist}_{\mathbb T}(q\alpha\bmod 1,K)>3\theta_j
+ \qquad(-L_j\le q\le r_j+L_j,\ q\in\mathbb Z). \tag{4}
+\]
+Choose \(k_j\ge1\) with \(\eta_k<\theta_j\) for all \(k\ge k_j\), and
+choose an integer \(s_j>\max(r_j,2N_{k_j-1}+L_j)\), where \(N_0=0\).
+
+For this \(j\), let \(J_j\) consist of the eligible \(t\in J(A_j,a_j)\)
+with \(2^t\ge M_j\), where \(a_j>0\) is as above.
+The \(J_j\) are eventually syndetic by the counting and deletion
+observations, since the gaps between the deleted index intervals
+tend to infinity. Apply Lemma~\ref{l:assign} to assign a family \(S_j\)
+of indices to each \(j\). Partition \(\mathbb T\) into \(p_j\) arcs
+of length at most \(\theta_j\) for some positive integer \(p_j\).
+In each \(I_t\) for \(t\in S_j\), select the largest class of
+\(A_j\cap I_t\) under the joint partition by the phase arc of
+\(n\alpha\bmod1\) and the residue of \(n\bmod s_j\).
+Let \(E_j\) be the union of these selected classes. In each
+assigned interval the class has at least
+\(a_j 2^t/(p_js_j)\) points. As \(S_j\) is eventually syndetic,
+there is a fixed \(g_j\) such that every sufficiently large \(N\)
+has a fully contained \(I_t\subset[1,N]\) with \(t\in S_j\) and
+\(2^t\ge 2^{-g_j}N\). For instance, take the last dyadic
+interval fully contained in \([1,N]\), then move back at most
+the gap bound of \(S_j\), and increase \(g_j\) by two.
+Thus \(\lo(E_j)\ge a_j2^{-g_j}/(p_js_j)>0\).
+
+Define \(x\) by
+\[
+ x_{n+\ell}=\frac{P_\ell(v_j)_\ell}{P_{n+\ell}}
+ \qquad(n\in E_j,\ 0\le\ell\le r_j)
+ \tag{5}
+\]
+and set every other coordinate to zero. Times in an assigned interval
+belong to just one prescription and are separated by at least \(s_j\).
+If \(n<m\) are in different assigned intervals, their indices differ by
+at least two, so \(n<m/2\). By (3) the block starting at \(n\) ends
+at or before \(9n/8<m\). Hence all blocks in (5) are disjoint.
+By (2) and (3) each coordinate in the block starting at \(n\)
+is bounded in modulus by \(2^{-3n/16}\). There are only finitely
+many blocks with bounded start time, and every block is finite.
+It follows that \(x\in c_0\).
+
+For \(n\in E_i\) the coordinates on \([0,r_i]\) of \(T^nx\) equal
+\(v_i\). Earlier blocks contribute nothing. A later block starting
+at \(m\in E_j\), \(m>n\), contributes a coordinate of modulus
+at most \(C_j/P_{m-n+\ell}\) for \(0\le\ell\le r_j\).
+If \(m\) and \(n\) are in different dyadic intervals,
+\(m-n+\ell\in[m/2,9m/8]\). By (2) and (3) this modulus is at most
+\(2^{-3m/16}<\varepsilon_i/2\), using \(m>n\ge M_i\).
+
+If the two times are in the same interval, then \(i=j\),
+\(d=m-n\ge s_j\), and the distance of \(d\alpha\bmod1\) to zero
+is at most \(\theta_j\). For each integer \(h\) with
+\(|h|\le L_j\) and \(0\le\ell\le r_j\), one has
+\(d+\ell+h>2N_{k_j-1}\) and, by (4),
+\[
+ \operatorname{dist}_{\mathbb T}((d+\ell+h)\alpha\bmod1,K)>2\theta_j.
+\]
+Thus \(d+\ell+h\) belongs neither to \(B_k\) for \(k<k_j\), by size,
+nor to \(B_k\) for \(k\ge k_j\), by its phase, and is positive.
+This gives \(P_{d+\ell}\ge 2^{L_j}\), so the coordinate is again
+of modulus less than \(\varepsilon_i/2\).
+Every error coordinate comes from at most one block, so
+\(\|T^nx-v_i\|\le\varepsilon_i/2<\varepsilon_i\).
+As \(E_i\subset A_i\) and \(\lo(E_i)>0\), this proves the
+hereditary lower property and Theorem~\ref{t:counterexample}.
+
+\section{Upper-density characterization for unilateral shifts}\label{s:shift}
+
+For \(A\subset\N\) set \(a_A(N)=|A\cap[1,N]|\) and \(a_A(0)=0\).
+The return set is \(\NT(x,U)=\{n:T^nx\in U\}\) for a nonempty open
+\(U\subset X\), a Banach space, and \(x\in X\).
+An upper frequently hypercyclic operator has one vector \(x\)
+with \(\hi(\NT(x,U))>0\) for all nonempty open \(U\).
+Bayart, Grivaux, Matheron and Menet relate initial weight products
+of shifts on \(c_0\) to transitivity \cite[Proposition~9.9]{bgmm},
+using the characterization of \(\mathcal F\)-transitive weighted
+shifts by B\`es, Menet, Peris and Puig \cite[Proposition~3.3]{bmpp}.
+The implication from~(1) to~(2) in Theorem~\ref{t:shift} below can
+also be obtained in this way: by the duality remark of
+\cite[Section~9.2]{bgmm}, a hereditarily upper frequently
+hypercyclic operator is transitive with respect to the dual family,
+the sets of lower density one, and \cite[Proposition~3.3]{bmpp}
+expresses this for shifts through the sets where the weight products
+exceed \(M\). More precisely, with \(\mathcal F\) the partition regular
+family of sets of positive upper density, \cite[Propositions~2.7(A)
+and~3.3]{bmpp} show that condition~(2) holds exactly when, for every
+\(A\in\mathcal F\), a dense \(G_\delta\) set of vectors has a dense orbit
+along \(A\). The converse implication asks for more: visits of positive
+upper density along \(A\) to every open set. This is where the assumption
+that \(T\) is upper frequently hypercyclic is used.
+
+\begin{theorem}\label{t:shift}
+Let $T$ be the unilateral weighted backward shift on the space $c_0(\N_0)$
+of complex null sequences, with the supremum norm. Let
+$w=(w_n)_{n\ge1}$ be its bounded weight sequence, so
+$(Tx)_j=w_{j+1}x_{j+1}$ for $j\ge0$. Set $P_0=1$ and
+$P_n=\prod_{k=1}^n w_k$ for $n\ge1$.
+If $T$ is upper frequently hypercyclic, then the following are equivalent.
+\begin{enumerate}
+\item $T$ is hereditarily upper frequently hypercyclic.
+\item For every $M>0$, the set $L_M=\{n\in\N:|P_n|\le M\}$ has upper density zero.
+\end{enumerate}
+Under these conditions, for every countable family of upper-density
+prescriptions there is a dense $G_\delta$ of simultaneous witnesses with
+positive density thresholds depending on the family.
+\end{theorem}
+
+The last assertion is the form, for these shifts, of the comeager set
+of witnesses for hereditary upper frequent hypercyclicity established
+in \cite{shmalo-upper}.
+
+\section{Proof of Theorem~\ref{t:shift}}
+
+\begin{lemma}\label{l:translate}
+Suppose $E\subset\N$ satisfies $\hi(E)>2\beta>0$. For each finite
+$F\subset\N$ there is an integer $h\ge1$ for which
+$|\{n\in F:h+n\in E\}|\ge\beta |F|$.
+\end{lemma}
+
+\begin{proof}
+For $F=\varnothing$ take $h=1$. Otherwise let $N=\max F$. Take
+$H\ge N/\beta$ with $a_E(H)\ge 2\beta H$. For each $n\in F$ the number
+of integers $1\le h\le H$ with $h+n\in E$ is at least
+$a_E(H)-n\ge\beta H$. Sum over $F$ and average over $h$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{t:shift}]
+If $\hi(L_M)>0$ for some $M>0$, take the prescribed times $L_M$ and
+the target $B(e_0,1/2)$, where $B(v,\varepsilon)$ is the open norm
+ball and $e_0=(1,0,\ldots)$. For any $x\in c_0$,
+$|(T^nx)_0|=|P_nx_n|\le M|x_n|\to0$ along $L_M$, so there are only
+finitely many hits.
+
+For the converse, all $w_n$ are nonzero, since a zero weight makes the
+zeroth coordinate of every orbit eventually zero. Fix a finite-support
+vector $v$ with support contained in $[0,r]$ for an integer $r\ge0$,
+and fix $\varepsilon>0$. Take an upper frequently hypercyclic vector
+$x$ and set $E=\NT(x,B(v,\varepsilon))$. Fix $0<2\beta<\hi(E)$.
+Given $A\subset\N$ with positive upper density, take $0<\alpha<\hi(A)$
+and put $\delta=\alpha\beta/(2(r+1))$.
+
+Let $O\subset c_0$ be nonempty open and $N_0\in\N$. Choose a
+finite-support $z\in O$ and $\rho>0$ with $B(z,\rho)\subset O$.
+Let $K\ge0$ be an integer with $z_j=0$ for $j>K$, and put
+$C=\max_{0\le j\le r}|P_j|\,(\|v\|+\varepsilon)$. Take $M>C/\rho$.
+For arbitrarily large $N\ge N_0$, the set
+\[
+F=\{n\in A\cap[1,N]:n>K,\quad |P_{n+j}|>M\text{ for all }0\le j\le r\}
+\]
+satisfies $|F|\ge\alpha N/2$. Indeed, $a_A(N)\ge\alpha N$ at arbitrarily
+large $N$, and $K$ initial times and finitely many translates of
+$L_M$ account for at most $o(N)$ removals. Here $o(N)$ denotes a quantity
+whose ratio to $N$ tends to zero.
+
+By Lemma~\ref{l:translate}, some $h\ge1$ gives at least $\beta|F|$
+points with $h+n\in E$. Retain the largest residue class modulo $r+1$
+among those points, obtaining $S$ with $|S|\ge\delta N$. For
+$n\in S$ and $0\le j\le r$ define the finite-support perturbation $y$ by
+\[
+y_{n+j}=\frac{P_{h+n+j}}{P_{n+j}}x_{h+n+j},
+\]
+and set all other coordinates to zero. The blocks are disjoint
+because the times in $S$ are spaced by at least $r+1$.
+As $h+n\in E$, the numerator in absolute value is
+$|P_j|\,|(T^{h+n}x)_j|\le C$. Thus $\|y\|<\rho$.
+
+For $n\in S$ and $j\ge0$, the coordinate $(T^ny)_j$ is
+$(T^{h+n}x)_j$ if $n+j$ belongs to the retained blocks, and zero
+otherwise. The block at $n$ contains all $n+j$ with $0\le j\le r$.
+Consequently $\|T^ny-v\|\le\|T^{h+n}x-v\|<\varepsilon$.
+Since $T^nz=0$ for $n>K$, the vector $z+y\in O$ has at least $\delta N$
+of the requested hits. The threshold $\delta$ is independent of $O$
+and $N_0$.
+
+For each prescription $(A,U)$, choose a ball $B(v,\varepsilon)\subset U$
+with $v$ of finite support. For each $N_0$, the union over $N\ge N_0$ of
+the sets of vectors with at least $\delta N$ such hits by $N$ is open:
+each fixed-$N$ condition is a finite union of finite intersections
+of preimages of the open ball. The preceding construction makes these
+unions dense. Intersect them over $N_0$ and over all prescriptions. By
+Baire's theorem the resulting set is dense and every vector in it has
+the required positive upper densities.
+\end{proof}
+
+\begin{corollary}
+For a hereditarily frequently hypercyclic unilateral weighted backward
+shift on $c_0$, the upper density of $\{n:|P_n|>M\}$ equals one
+for each $M>0$. The hereditary upper property for such a shift is
+equivalent to the lower density of that set equaling one for each $M>0$.
+\end{corollary}
+The first assertion also follows from the remark in \cite[Section~9.2]{bgmm} that every hereditarily
+frequently hypercyclic operator is transitive with respect to the family of sets of upper density one, together
+with \cite[Proposition~3.3]{bmpp}. A direct argument is short.
+\begin{proof}
+If $\lo(L_M)>0$, the prescription $(L_M,B(e_0,1/2))$
+contradicts the hereditary lower property by the zeroth-coordinate
+argument. The second assertion follows from Theorem~\ref{t:shift},
+since positive lower density implies positive upper density.
+\end{proof}
+
+\section{Density completion}
+\begin{theorem}\label{t:density}
+For $A\subset\N$ the following are equivalent.
+\begin{enumerate}
+\item Some $C\supset A$ satisfies $\lo(C)>0$ and $\lo(C\setminus A)=0$.
+\item For some $c\in(0,1]$, the function
+\[
+D_c(N)=\max_{0\le k\le N}(\lceil ck\rceil-a_A(k))
+\]
+satisfies $\liminf_{N\to\infty}D_c(N)/N=0$.
+\item Some $C$ with $\lo(C)>0$ satisfies $\hi(H\cap A)>0$ for every
+$H\subset C$ with $\lo(H)>0$.
+\end{enumerate}
+For a hereditarily frequently hypercyclic operator $T$ and any countable
+family $(A_j,U_j)$ of prescribed time sets satisfying these conditions
+and nonempty open targets, there is an $x$ with
+$\hi(A_j\cap\NT(x,U_j))>0$ for every $j$.
+\end{theorem}
+\begin{proof}
+For (1) to (2), fix $0<c<\lo(C)$. Eventually $a_C(k)\ge\lceil ck\rceil$,
+so $D_c(N)$ is bounded by the maximum of a fixed constant and
+$a_{C\setminus A}(N)$. For (2) to (1), the increments of $D_c$ are
+zero or one and they are zero at points of $A$. Take
+$C=A\cup\{N\in\N:D_c(N)>D_c(N-1)\}$. Its counting function is
+$a_A(N)+D_c(N)\ge\lceil cN\rceil$ and its added points have lower
+density zero. For (1) to (3), along a sequence with
+$a_{C\setminus A}(N)/N\to0$ one has
+$a_{H\cap A}(N)/N\ge a_H(N)/N-a_{C\setminus A}(N)/N$.
+For (3) to (1), the choice $H=C\setminus A$ contradicts (3)
+if $\lo(C\setminus A)>0$. Enlarge $C$ by $A$.
+Finally, apply hereditary frequent hypercyclicity to the completions
+and use (3) with their return subsets.
+\end{proof}
+
+\section*{Open problems}
+\begin{enumerate}
+\item Is there a hereditarily frequently hypercyclic operator on a Hilbert space that is not hereditarily upper
+frequently hypercyclic? A weighted backward shift on $\ell^p$, $1\le p<\infty$, cannot serve. Conjugating by a diagonal
+unitary, we may take the weights positive; by a theorem of Bayart and Ruzsa \cite[Theorem~2]{bayart-ruzsa}, an upper
+frequently hypercyclic shift on $\ell^p$ then satisfies $\sum_n|P_n|^{-p}<\infty$. The vectors
+$e_\lambda=\sum_n\lambda^nP_n^{-1}e_n$ are then eigenvectors for every unimodular $\lambda$; they are perfectly
+spanning, and \cite[Theorem~3.20]{bgmm} gives hereditary upper frequent hypercyclicity. The construction above
+needs $P_n=1$ on a set of positive upper density, which the summability condition forbids, and it works in the
+supremum norm, where each error coordinate of $T^nx$ is controlled separately.
+\item Does every chaotic hereditarily frequently hypercyclic operator satisfy hereditary upper frequent
+hypercyclicity? For a weighted backward shift on $c_0$ with $P_n\to\infty$ the answer is positive: the vectors
+$e_\lambda=\sum_n\lambda^nP_n^{-1}e_n$ lie in $c_0$ and are eigenvectors for every unimodular $\lambda$, they are
+perfectly spanning, and \cite[Theorem~3.20]{bgmm} applies. The shift of Theorem~\ref{t:counterexample} has $P_n=1$ on the
+infinite set $B$, so it has no unimodular eigenvectors in $c_0$ and is not chaotic. By a theorem of Zhao
+\cite[Theorem~1]{zhao-inv}, a weighted backward shift on $c_0$ that is not chaotic has the point mass at zero as its only
+invariant Borel probability measure; so the invariant-measure criterion of \cite{shmalo-upper} cannot apply
+to the shift of Theorem~\ref{t:counterexample}.
+\item Is there a bilateral weighted shift on $c_0(\mathbb Z)$ that is hereditarily frequently hypercyclic but not
+hereditarily upper frequently hypercyclic? The argument uses the one-sided structure: the coordinates of $T^nx$ on
+$[0,r]$ are read off from $x$ on $[n,n+r]$ alone, and nothing has to be controlled on the negative side.
+\item Theorem~\ref{t:shift} characterizes hereditary upper frequent hypercyclicity of upper frequently hypercyclic
+shifts on $c_0$ through the sets $L_M$. Is there a characterization of hereditary frequent hypercyclicity for
+weighted backward shifts on $c_0$ in terms of the densities of the level sets $L_M$? The proof of the lower property
+above uses the arithmetic position of the set $B$ (the rotation phases that define it), not only the densities of
+the sets where $P_n$ is bounded.
+\end{enumerate}
+
+\section*{Code and data availability}
+{\sloppy No code or data are used in the proofs. The source files and the compiled paper are at
+\url{https://github.com/yspennstate/hereditary-frequent-hypercyclicity-need-not-imply-hereditary-upper-frequent-hypercyclicity}.
+The work used Math Brain~\cite{MathBrainRepo}.\par}
+
+\section*{Acknowledgments}
+This work was done by multiple AI agents, Claude (Anthropic) and Codex (OpenAI), connected to Math
+Brain~\cite{MathBrainRepo} and working inside the Brain framework~\cite{BrainFramework}; see also the Math Brain
+paper~\cite{MathBrainPaper}.
+
+\section*{Funding}
+The research presented in this paper was supported by the European Research Council (ERC) under the European Union's
+Horizon Europe research and innovation program (grant agreement No.~101041711). It was also supported by the Simons
+Foundation as part of the Collaboration on the Mathematical and Scientific Foundations of Deep Learning, by Heights Labs,
+by Convex Nexus Capital, by the Israel Science Foundation (grant number 2258/19 and ISF Grant 4101/25), and by Axia
+through the BRAG Research Partnership. Computational resources were provided in part by Google Cloud through its
+education credits program (credit 530550103).
+
+\section*{Declaration of competing interest}
+The author holds equity in Heights Labs and in Convex Nexus Capital and has a management role at Convex Nexus Capital.
+These entities are included in the funding declaration above.
+
+\section*{Declaration of generative AI and AI-assisted technologies}
+This paper is part of a research project on AI systems working on open problems in mathematics. The author chose the
+project, its goals and its list of problems, from which \cite[Question~9.17]{bgmm} was taken. An OpenAI Codex session
+(model gpt-6.2-sol, reasoning effort high) proposed the construction, wrote proofs of Theorem~\ref{t:shift} and the
+density completion criterion, and wrote the first manuscript. A second Codex session (model gpt-6.2-sol, reasoning effort
+high), given the manuscript and its claim as an auditor, checked
+Theorem~\ref{t:shift}, its proof and the completion criterion. A Claude Opus 5.5 (Anthropic) session checked the
+construction of Section~\ref{s:counter} and the citations against their sources, edited the text, and added the credits to earlier
+work and the open problems; a second Claude session read the paper as a referee. The questions and the definitions are
+due to Bayart, Grivaux, Matheron and Menet, and one direction of Theorem~\ref{t:shift} also follows from their duality
+remark with the criterion of B\`es, Menet, Peris and Puig; the new part is the example of
+Theorem~\ref{t:counterexample} and the converse direction of Theorem~\ref{t:shift}. No proof
+assistant was used. The human author directed and authorized the final release of this paper, stands behind every
+mathematical claim, citation and any remaining error, and assumes full and sole scholarly responsibility.
+
+\appendix
+\section{Notation}
+
+\noindent\begin{tabular}{@{}p{0.34\linewidth}p{0.62\linewidth}@{}}
+$\mathbb T,\lambda,\alpha$ & Circle, normalized measure and irrational rotation parameter \\
+$K,K_\eta,\eta_k$ & Closed phase set, its neighborhood and window radii \\
+$m_k,N_k,B_k,B$ & Dyadic exponents, scales, bad windows and their union with zero \\
+$I_t,J(A,a),J_j,S_j$ & Dyadic intervals, dense indices, eligible and assigned indices \\
+$H_{j,k},R_j,C_{j,k},D_{j,k}$ & Assignment windows, lengths, candidates and matched lists \\
+$A_j,U_j,E_j$ & Prescribed times, targets and retained return times \\
+$v_j,r_j,\varepsilon_j,C_j$ & Finite-support targets, support bounds, radii and coefficient bounds \\
+$M_j,L_j,\theta_j$ & Initial time, product-distance and phase thresholds \\
+$k_j,s_j,p_j,g_j$ & First usable scale, time spacing, and arc and gap bounds \\
+$p,q,Q$ & Rational approximation numerator, denominator and pigeonhole parameter \\
+\end{tabular}
+
+\medskip
+\noindent\begin{tabular}{@{}p{0.34\linewidth}p{0.62\linewidth}@{}}
+$\N,\N_0$ & Positive and nonnegative integers \\
+$a_A,\lo,\hi$ & Prefix count, lower density and upper density \\
+$X,T,\NT$ & Banach space, operator and return set \\
+$c_0,B(v,\varepsilon)$ & Null sequences, open supremum-norm ball \\
+$w_n,P_n,L_M$ & Weights, initial products and bounded-product level set \\
+$e_0$ & Zeroth unit coordinate vector \\
+$A,E,F,S$ & Prescribed, return, eligible and selected times \\
+$O,z,y$ & Initial open set, finite-support point and perturbation \\
+$r,K$ & Support bounds for $v$ and $z$ \\
+$N,N_0,h,H$ & Prefix length, its lower bound, shift and averaging length \\
+$\alpha,\beta,\delta$ & Positive counting thresholds \\
+$\rho,M,C$ & Initial radius, product cutoff and numerator bound in the upper-density characterization \\
+$C,c,D_c$ & Completion, density threshold and running deficit in the completion criterion
+\end{tabular}
+\begin{thebibliography}{2}
+\bibitem{szabo-tardos}
+T.~Szab\'o and G.~Tardos,
+\emph{Extremal problems for transversals in graphs with bounded degree},
+Combinatorica \textbf{26} (2006), 333--351.
+\bibitem{bgmm}
+F.~Bayart, S.~Grivaux, E.~Matheron and Q.~Menet,
+\emph{Hereditarily frequently hypercyclic operators and disjoint frequent
+hypercyclicity},
+Ergodic Theory Dynam. Systems \textbf{45} (2025), 3021--3072.
+doi:10.1017/etds.2025.13. arXiv:2409.07103 (question and theorem
+numbers as there).
+\bibitem{he-rigid}
+Z.~He,
+\emph{A uniformly rigid chaotic operator with hereditary frequent hypercyclicity}, 2026.
+Zenodo, doi:10.5281/zenodo.24799184.
+\bibitem{shmalo-q98}
+Y.~Shmalo,
+\emph{Hereditary lower-density transitivity without hereditary frequent hypercyclicity}, 2026.
+Zenodo, doi:10.5281/zenodo.25094508.
+\bibitem{shmalo-upper}
+Y.~Shmalo,
+\emph{Upper density along a prescribed set, ergodic measures and mixing in hereditary frequent hypercyclicity}, 2026.
+Zenodo, doi:10.5281/zenodo.25109065.
+\bibitem{bmpp}
+J.~B\`es, Q.~Menet, A.~Peris and Y.~Puig,
+\emph{Strong transitivity properties for operators},
+J. Differential Equations \textbf{266} (2019), 1313--1337.
+doi:10.1016/j.jde.2018.07.076.
+\bibitem{he}
+Z.~He,
+\emph{A hereditarily frequently hypercyclic operator with only the zero periodic point}, 2026.
+Zenodo, doi:10.5281/zenodo.24767639.
+\bibitem{bayart-ruzsa}
+F.~Bayart and I.~Z.~Ruzsa,
+\emph{Difference sets and frequently hypercyclic weighted shifts},
+Ergodic Theory Dynam. Systems \textbf{35} (2015), 691--709.
+doi:10.1017/etds.2013.77. arXiv:1305.2325 (theorem numbers as there).
+\bibitem{haxell}
+P.~E.~Haxell,
+\emph{A note on vertex list colouring},
+Combin. Probab. Comput. \textbf{10} (2001), 345--347.
+\bibitem{zhao}
+G.~Zhao,
+\emph{Hereditary frequent hypercyclicity and spectral rigidity}, 2026.
+Zenodo, doi:10.5281/zenodo.24925346.
+\bibitem{zhao-inv}
+G.~Zhao,
+\emph{Invariant probabilities force chaos for weighted shifts}, 2026.
+Zenodo, doi:10.5281/zenodo.24963992.
+\bibitem{MathBrainRepo} Y.~Shmalo, \emph{Math Brain: public snapshot, code and tests}, 2026.
+\url{https://github.com/yspennstate/math-brain-public}
+\bibitem{MathBrainPaper} Y.~Shmalo, \emph{Math Brain: shared, auditable memory for multi-agent mathematical research},
+October 2026. \url{https://github.com/yspennstate/math-brain-public/tree/main/papers/math-brain-2026-10-24}
+\bibitem{BrainFramework} Y.~Shmalo, \emph{Brain Framework}, public software repository, 2026.
+\url{https://github.com/yspennstate/brain-framework-public}
+\end{thebibliography}
+\end{document}
