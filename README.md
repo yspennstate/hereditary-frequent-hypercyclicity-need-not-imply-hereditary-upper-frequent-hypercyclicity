@@ -13,6 +13,6 @@ A unilateral weighted backward shift on the complex space c_0 is constructed whi
 ## Files
 
 - `hereditary-frequent-hypercyclicity-need-not-imply-hereditary-upper-frequent-hypercyclicity.tex`: LaTeX source (the bibliography is inline).
-- `hereditary-frequent-hypercyclicity-need-not-imply-hereditary-upper-frequent-hypercyclicity.pdf`: the compiled paper.
+- [`hereditary-frequent-hypercyclicity-need-not-imply-hereditary-upper-frequent-hypercyclicity.pdf`](hereditary-frequent-hypercyclicity-need-not-imply-hereditary-upper-frequent-hypercyclicity.pdf): the compiled paper.
 
 No code or data are used in the proofs.
